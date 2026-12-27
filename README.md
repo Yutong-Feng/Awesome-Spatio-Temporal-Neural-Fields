@@ -6,8 +6,8 @@
 
 A curated reading list and taxonomy of **neural fields** (also known as **implicit neural representations**, or **INRs**) for **spatio-temporal data**, accompanying our survey paper:
 
-> **Neural Fields for Learning Spatio-Temporal Data: A Survey**
-> Yutong Feng, Weiming Huang, Yutong Xia, Yuankai Wu, Yuxuan Liang*, See-Kiong Ng*
+> **Neural Fields for Learning Spatio-Temporal Data: A Survey**<br>
+> Yutong Feng, Weiming Huang, Yutong Xia, Yuankai Wu, Yuxuan Liang*, See-Kiong Ng*<br>
 > [[alphaXiv]](https://www.alphaxiv.org/abs/2612.neural-fields-spatiotemporal-data-survey) | [[DOI: 10.83249/91c6-w905]](https://doi.org/10.83249/91c6-w905) | [[Zenodo Archive]](https://doi.org/10.5281/zenodo.25149673)
 
 Spatio-temporal data are often collected at irregular locations, times, and resolutions that rarely match where predictions are needed. This repository tracks neural field methods scattered across **spatio-temporal data mining (STDM)**, **scientific machine learning (SciML)**, and **GeoAI**, organized around a unified component-based formulation.
